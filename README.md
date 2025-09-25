@@ -1,6 +1,7 @@
 # Bonny Startup Simulation - TypeScript Project
 
 This repository contains a **TypeScript project** developed as part of the [**Start2Impact TypeScript course**](https://www.start2impact.it/). The project models a simplified system of a startup that facilitates citizen access to government incentives, focusing on interactions between startups, state incentives, and participating citizens.
+
 [CodePen Link](https://codepen.io/cla91/pen/MYKaMmy?editors=0001)
 
 > **Note:** All code, variable names, and comments are written in **Italian**.
@@ -45,7 +46,7 @@ src/
 index.html # Entry point to run the project in the browser
 ```
 
-- The project is initialized using **Vite**, allowing you to run it in the browser and see the console output directly.ù
+- The project is initialized using **Vite**, allowing you to run it in the browser and see the console output directly.
 
 ### How to run
 
