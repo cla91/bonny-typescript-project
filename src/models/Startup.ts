@@ -27,11 +27,11 @@ export default class Startup implements IStartup {
     if (!incentivoGiaPresente) {
       this.incentiviRicevuti.push(incentivo);
       console.log(
-        `Startup ${this.nome} ha ricevuto l'incentivo con codice: ${incentivo.codiceIdentificativo}.`
+        `Startup ${this.nome} ha ricevuto l'incentivo ${incentivo.codiceIdentificativo}.`
       );
     } else {
       console.log(
-        `L'incentivo con il codice ${incentivo.codiceIdentificativo} è gia stato ricevuto dalla Startup ${this.nome}.`
+        `L'incentivo ${incentivo.codiceIdentificativo} è gia stato ricevuto dalla Startup ${this.nome}.`
       );
     }
   }
